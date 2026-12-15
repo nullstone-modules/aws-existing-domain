@@ -1,4 +1,4 @@
-# 0.1.0 (Unreleased)
+# 0.1.0 (Dec 15, 2026)
 * Migrated delegator from IAM user to IAM role.
   * Upgrading destroys the `delegator` IAM user and its access key.
   * The `delegator` output is now `{ role_arn, session_duration }`; it no longer has `access_key`/`secret_key`.
